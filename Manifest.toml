@@ -1,0 +1,10 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.12.3"
+manifest_format = "2.0"
+project_hash = "4b7999688311fff1598e5420c0304e9697a98de2"
+
+[[deps.InnerPackage]]
+path = "InnerPackage"
+uuid = "4083113f-f9bd-49d2-b87e-b36b13afa595"
+version = "0.1.0"

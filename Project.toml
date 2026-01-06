@@ -1,0 +1,5 @@
+[deps]
+InnerPackage="4083113f-f9bd-49d2-b87e-b36b13afa595"
+
+[sources]
+InnerPackage = {path = "InnerPackage"}
