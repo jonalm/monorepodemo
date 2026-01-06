@@ -1,0 +1,4 @@
+name = "InnerPackage"
+uuid = "4083113f-f9bd-49d2-b87e-b36b13afa595"
+version = "0.1.0"
+authors = ["Jon Alm Eriksen <jon.alm.eriksen@protonmail.com>"]
